@@ -2,7 +2,7 @@ This documentation provides step-by-step instructions for starting the OpenSearc
 
 # Prerequisites
 
-Before starting the OpenSearch-Metadata-Hub, ensure that you have Docker installed on your machine. If Docker is not installed, please refer to the Docker documentation for instructions specific to your operating system.
+Before starting the OpenSearch-Metadata-Hub, ensure that you have Docker installed on your machine. If Docker is not installed, please refer to the Docker documentation for instructions specific to your operating system: [link to docker](https://docs.docker.com/)
 
 # Getting Started
 
