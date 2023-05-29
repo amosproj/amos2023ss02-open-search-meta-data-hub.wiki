@@ -4,6 +4,41 @@ This documentation provides step-by-step instructions for starting the OpenSearc
 
 Before starting the OpenSearch-Metadata-Hub, ensure that you have Docker installed on your machine. If Docker is not installed, please refer to the Docker documentation for instructions specific to your operating system: [link to docker](https://docs.docker.com/)
 
+# Important Linux Settings
+
+For production workloads on Linux, it is important to configure the virtual memory settings correctly. Follow these steps:
+
+1. Check the current value of `vm.max_map_count` by running the following command:
+
+   ```
+   cat /proc/sys/vm/max_map_count
+   ```
+
+   Ensure that the value is set to at least 262144. If the value is lower, continue with the following steps to increase it.
+
+2. Open the `/etc/sysctl.conf` file using a text editor:
+
+   ```
+   sudo <text-editor-of-choice> /etc/sysctl.conf
+   ```
+
+3. Add the following line to the end of the file:
+
+   ```
+   vm.max_map_count=262144
+   ```
+
+4. Save the file and exit the text editor.
+
+5. Run the following command to reload the sysctl settings:
+
+   ```
+   sudo sysctl -p
+   ```
+
+   This will apply the changes made in the `/etc/sysctl.conf` file.
+
+
 # Getting Started
 
 1. Start "Docker Desktop" on your machine.
