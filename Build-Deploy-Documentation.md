@@ -8,7 +8,7 @@ Before starting the OpenSearch-Metadata-Hub, ensure that you have Docker install
 
 1. Start "Docker Desktop" on your machine.
 
-2. Navigate to our repository and download the latest release of the OpenSearch-Metadata-Hub project: [link to the release](image)
+2. Navigate to our repository and download the latest release of the OpenSearch-Metadata-Hub project: [link to the release](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub.git/releases/latest)
 
 3. Create a `.env` file in the project directory. This file should contain key-value pairs for `URL_CORE_1` and `PW_USER_CORE_1`, where you can store your credentials. Here is an example of how the contents should look:
 
