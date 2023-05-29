@@ -25,5 +25,6 @@ Docs:
 * [User Documentation](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub)
 * [Design Documentation](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub)
 * [Build/Deploy Documentation](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub)
-* Check out our amazing logo
+
+# Check out our amazing logo
 ![image](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub/assets/91979330/71593ad7-84cf-4c27-9490-db461b5a38c9)
