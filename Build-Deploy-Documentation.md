@@ -1,12 +1,10 @@
-# OpenSearch-Metadata-Hub GitHub Wiki Build Documentation
-
 This documentation provides step-by-step instructions for starting the OpenSearch-Metadata-Hub project using Docker. Follow the guidelines below to get started:
 
-## Prerequisites
+# Prerequisites
 
 Before starting the OpenSearch-Metadata-Hub, ensure that you have Docker installed on your machine. If Docker is not installed, please refer to the Docker documentation for instructions specific to your operating system.
 
-## Getting Started
+# Getting Started
 
 1. Start "Docker Desktop" on your machine.
 
@@ -35,7 +33,7 @@ Before starting the OpenSearch-Metadata-Hub, ensure that you have Docker install
 
 6. Once the services are up and running, you can access the OpenSearch-Metadata-Hub website on your local machine at `http://localhost:8000`.
 
-## Stopping the Services
+# Stopping the Services
 
 To stop all services, follow these steps:
 
@@ -49,7 +47,7 @@ To stop all services, follow these steps:
    docker-compose down
    ```
 
-## Clearing Persistent Data
+# Clearing Persistent Data
 
 If you need to clear imported data or any persistent data, you can use the `-v` option in the `docker-compose down` command. However, please note that this action cannot be undone. To clear persistent data, follow these steps:
 
