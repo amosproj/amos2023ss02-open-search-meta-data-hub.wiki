@@ -45,7 +45,7 @@ For production workloads on Linux, it is important to configure the virtual memo
 
 2. Navigate to our repository and download the latest release of the OpenSearch-Metadata-Hub project: [link to the release](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub/releases)
 
-3. Create a `.env` file in the project directory. This file should contain key-value pairs for `URL_CORE_1` and `PW_USER_CORE_1`, where you can store your credentials. Here is an example of how the contents should look:
+3. **Create a `.env` file in the `src/` folder** of the project directory. This file should contain key-value pairs for `URL_CORE_1` and `PW_USER_CORE_1`, where you can store your credentials. Here is an example of how the contents should look:
 
    ```
    URL_CORE_1=https://metadahub.de/example
