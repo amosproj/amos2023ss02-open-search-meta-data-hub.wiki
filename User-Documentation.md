@@ -1,6 +1,6 @@
 This guide will walk you through the key features of the OpenSearch-Metadata-Hub platform. It describes how you can navigate through the website, perform full-text searches on metadata tags, and visualize data using.
 
-## Navigation Bar
+# Navigation Bar
 
 The navigation bar of the OpenSearch-Metadata-Hub website offers easy access to the following sites:
 
