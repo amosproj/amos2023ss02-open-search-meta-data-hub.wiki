@@ -1,4 +1,4 @@
-This guide will walk you through the key features of the OpenSearch-Metadata-Hub platform. It describes how you can navigate through the website, perform full-text searches on metadata tags, and visualize data using.
+This guide will walk you through the key features of the OpenSearch-Metadata-Hub platform. It describes how you can navigate through the website, perform full-text searches on metadata tags, and visualize the data.
 
 # Navigation Bar
 
@@ -15,7 +15,7 @@ The navigation bar of the OpenSearch-Metadata-Hub website offers easy access to 
 
 # Full-Text Search on Metadata Tags
 
-The OpenSearch-Metadata-Hub offers a full-text search functionality on all imported metadata tags. Using the search bar, you can find specific metadata based on your search criteria. Here's how to use the full-text search feature:
+The OpenSearch-Metadata-Hub offers a full-text search functionality on the metadata tag "FileName". Using the search bar, you can find specific metadata based on your search criteria. Here's how to use the full-text search feature:
 
 1. Click on the "Search" option in the navigation bar to access the search functionality.
 
