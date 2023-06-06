@@ -2,7 +2,8 @@ This documentation explains the architecture of the OpenSearch-Metadata-Hub.
 
 # Runtime architecture
 
-![image](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub/blob/7973837191b65b542aaf8628ea284dd55cd198ad/Deliverables/sprint-06/runtime-architecture.pdf)
+![Runtime_Architecture drawio](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub/assets/66528947/cf865aaa-929d-4581-b75f-767ad5694920)
+
 
 ## MetaDataHub
 
