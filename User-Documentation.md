@@ -14,6 +14,8 @@ The navigation bar of the OpenSearch-Metadata-Hub website offers easy access to 
 
 - **Files-type**: The "Files-type" option provides a pie chart visualization that illustrates the distribution of different file types in the metadata tags.
 
+- **Statistics**: The "Statistics" option allows you to import Visualizations created in the OpenSearch Dashboard as an iframe and display them on the website.
+
 - **About**: Clicking on the "About" option will redirect you to the website of Graudata, the organization behind the OpenSearch-Metadata-Hub. Here, you can find additional information and resources related to the platform.
 
 # Simple Search
@@ -65,3 +67,24 @@ To access the pie chart visualization:
 3. You can interact with the pie chart by hovering over segments to view detailed information.
 
 The pie chart visualization provides a quick overview of the file types present in the metadata, helping you gain insights into the dataset's composition.
+
+# Importing Visualizations from OpenSearch Dashboard
+
+You can easily import Visualizations created in the OpenSearch Dashboard and display them on your website. Here's how to do it:
+
+1. Create a Visualization in the OpenSearch Dashboard under the "Visualize" tab.
+
+2. Once you have created the Visualization, go to the "Share" option at the top of the OpenSearch Dashboard website.
+
+3. Click on "Embed code" and then select "Copy iFrame code".
+
+4. Go to your own website and select the "Statistics" option in the navigation bar.
+
+5. On the Statistics page, you will find an input field.
+
+6. Paste the copied iFrame code into the input field.
+
+7. Hit Enter to display the Visualization on the website.
+
+By following these steps, you can easily import Visualizations created in the OpenSearch Dashboard and embed them into your own website, allowing you to present and share your data visualizations seamlessly.
+
