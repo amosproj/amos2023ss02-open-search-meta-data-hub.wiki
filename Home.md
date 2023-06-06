@@ -24,7 +24,7 @@ With MdH-OpenSearch, you have a comprehensive search solution that combines esse
 Docs:
 
 * [User Documentation](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub/wiki/User-Documentation)
-* [Design Documentation](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub)
+* [Design Documentation](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub/wiki/Design-Documentation)
 * [Build/Deploy Documentation](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub/wiki/Build-Deploy-Documentation)
 
 # Check out our amazing logo
