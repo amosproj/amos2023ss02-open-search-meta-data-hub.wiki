@@ -4,7 +4,7 @@
 The MdH-OpenSearch is an end-user search engine for the Metadata-Hub. Based on a OpenSearch Cluster. Everything is completely pre-installed and pre-configured within a Docker container. Our search engine aims to provide users with a user-friendly way to search for metadata in the OpenSearch and quickly find relevant information. With the end-user search engine, users can refine their search queries and obtain targeted results using intuitive search functions and filtering options. The search engine also allows them to search for different categories of metadata to further customize their search results.
 
 
-### MdH-OpenSearch integrates all these functionalities into a single search engine, allowing you to:
+## MdH-OpenSearch integrates all these functionalities into a single search engine, allowing you to:
 
 1. Perform Full-text Search: It includes built-in capabilities for conducting powerful full-text searches, enabling you to search and retrieve relevant information from your indexed data.
 
