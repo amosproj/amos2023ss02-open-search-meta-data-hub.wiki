@@ -68,23 +68,14 @@ To access the pie chart visualization:
 
 The pie chart visualization provides a quick overview of the file types present in the metadata, helping you gain insights into the dataset's composition.
 
-# Importing Visualizations from OpenSearch Dashboard
+# Visualizations from OpenSearch Dashboard
 
-You can easily import Visualizations created in the OpenSearch Dashboard and display them on your website. Here's how to do it:
+The OpenSearch-Metadata-Hub imports your Visualizations from the OpenSearch Dashboard and can display them. Here's how to do it:
 
-1. Create a Visualization in the OpenSearch Dashboard under the "Visualize" tab.
+1. Create a Visualization in the OpenSearch Dashboard under the "Visualize" tab. Make sure to click on the "Save" button and provide a name for the Visualization. This step is essential for the Visualization to be shown in the OpenSearch-Metadata-Hub.
 
-2. Once you have created the Visualization, go to the "Share" option at the top of the OpenSearch Dashboard website.
+2. Upon refreshing the OpenSearch-Metadata-Hub site, you will find a table that contains the titles, types (e.g., Pie or Horizontal Bar), and the last update date of all the saved Visualizations from the OpenSearch Dashboard.
 
-3. Click on "Embed code" and then select "Copy iFrame code".
+3. To toggle the display of a specific Visualization, simply click on its title in the table.
 
-4. Go to your own website and select the "Statistics" option in the navigation bar.
-
-5. On the Statistics page, you will find an input field.
-
-6. Paste the copied iFrame code into the input field.
-
-7. Hit Enter to display the Visualization on the website.
-
-By following these steps, you can easily import Visualizations created in the OpenSearch Dashboard and embed them into your own website, allowing you to present and share your data visualizations seamlessly.
-
+By following these steps, you can seamlessly integrate Visualizations created in the OpenSearch Dashboard into the OpenSearch-Metadata-Hub and easily access and toggle their display within the hub's interface.
