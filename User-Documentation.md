@@ -12,9 +12,7 @@ The navigation bar of the OpenSearch-Metadata-Hub website offers easy access to 
 
     - **Advanced Search**: The "Advanced Search" option allows you to search for metadata using multiple parameters.
 
-- **Files-type**: The "Files-type" option provides a pie chart visualization that illustrates the distribution of different file types in the metadata tags.
-
-- **Statistics**: The "Statistics" option allows you to import Visualizations created in the OpenSearch Dashboard as an iframe and display them on the website.
+- **Visualizations**: The "Visualizations" option allows you to view a list of Visualizations created in the OpenSearch Dashboard.
 
 - **About**: Clicking on the "About" option will redirect you to the website of Graudata, the organization behind the OpenSearch-Metadata-Hub. Here, you can find additional information and resources related to the platform.
 
@@ -53,20 +51,6 @@ The Advanced Search feature of the OpenSearch-Metadata-Hub allows you to search 
 8. Click the "Search" button to start the search and show the results.
 
 The Advanced Search feature provides a powerful way to narrow down your search and find specific metadata based on multiple criteria.
-
-# Pie Chart Visualization of File Types
-
-The OpenSearch-Metadata-Hub provides a pie chart visualization to help you understand the distribution of different file types within the imported metadata. This visualization gives you a visual representation of the data, allowing you to identify patterns and analyze the composition of the metadata.
-
-To access the pie chart visualization:
-
-1. Navigate to the "Files-type" option in the navigation bar.
-
-2. The OpenSearch-Metadata-Hub will generate a pie chart that represents the distribution of file types within the metadata. Each segment of the pie chart corresponds to a specific file type, and the size of each segment reflects its proportion in the overall dataset.
-
-3. You can interact with the pie chart by hovering over segments to view detailed information.
-
-The pie chart visualization provides a quick overview of the file types present in the metadata, helping you gain insights into the dataset's composition.
 
 # Visualizations from OpenSearch Dashboard
 
