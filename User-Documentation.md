@@ -44,11 +44,13 @@ The Advanced Search feature of the OpenSearch-Metadata-Hub allows you to search 
 
 5. In the third field, enter the value you want to compare the metadata tag against.
 
-6. Repeat steps 2-5 to add more parameters if needed.
+7. In the 4th step, you can weight this search criteria. You can enter a value between 1 and 100. If you don't enter anything, the default value will be 1.
 
-7. All the restrictions for the parameters will be checked using the "AND" operator, meaning all conditions must be met.
+7. Repeat steps 2-5 to add more parameters if needed.
 
-8. Click the "Search" button to start the search and show the results.
+8. All the restrictions for the parameters will be checked using the "AND" operator, meaning all conditions must be met.
+
+9. Click the "Search" button to start the search and show the results.
 
 The Advanced Search feature provides a powerful way to narrow down your search and find specific metadata based on multiple criteria.
 
