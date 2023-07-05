@@ -1,10 +1,10 @@
-This guide will walk you through the key features of the OpenSearch-Metadata-Hub platform. It describes how you can navigate through the website, perform full-text searches on metadata tags, and visualize the data.
+This guide will walk you through the key features of the Metadata-Hub-OpenSearch platform. It describes how you can navigate through the website, perform full-text searches on metadata tags, and visualize the data.
 
 # Navigation Bar
 
 The navigation bar of the OpenSearch-Metadata-Hub website offers easy access to the following sites:
 
-- **OS-MDH**: The "OS-MDH" option serves as the starting point of the website. By selecting this option, you can navigate to the main page of the OpenSearch-Metadata-Hub.
+- **MdH-OS**: The "MdH-OS" option serves as the starting point of the website. By selecting this option, you can navigate to the main page of the Metadata-Hub-OpenSearch.
 
 - **Search**: Clicking on the "Search" option allows you to perform searches on metadata.
 
@@ -12,13 +12,13 @@ The navigation bar of the OpenSearch-Metadata-Hub website offers easy access to 
 
     - **Advanced Search**: The "Advanced Search" option allows you to search for metadata using multiple parameters.
 
-- **Visualizations**: The "Visualizations" option allows you to view a list of Visualizations created in the OpenSearch Dashboard.
+- **Dashboards**: The "Dashboards" option allows you to view a list of Dashboards created in the OpenSearch-Dashboard.
 
-- **About**: Clicking on the "About" option will redirect you to the website of Graudata, the organization behind the OpenSearch-Metadata-Hub. Here, you can find additional information and resources related to the platform.
+- **About**: Clicking on the "About" option will redirect you to the website of Graudata, the organization behind the MdH-OpenSearch. Here, you can find additional information and resources related to the platform.
 
 # Simple Search
 
-The OpenSearch-Metadata-Hub offers a full-text search functionality on the metadata tag "FileName". Using the search bar, you can find specific metadata based on your search criteria. Here's how to use the full-text search feature:
+The MdH-OpenSearch offers a full-text search functionality on the metadata tag "FileName". Using the search bar, you can find specific metadata based on your search criteria. Here's how to use the full-text search feature:
 
 1. Click on the "Search" option in the navigation bar and select "Simple Search".
 
@@ -26,13 +26,13 @@ The OpenSearch-Metadata-Hub offers a full-text search functionality on the metad
 
 3. Click the "Search" button to initiate the search.
 
-4. The OpenSearch-Metadata-Hub will perform a search across all file names and display the results that match your query. You can browse through the search results and click on specific items to view detailed information.
+4. The MdH-OpenSearch will perform a search across all file names and display the results that match your query. You can browse through the search results and click on specific items to view detailed information.
 
 The full-text search feature allows you to quickly locate relevant metadata, making it easier to find the information you need.
 
 # Advanced Search
 
-The Advanced Search feature of the OpenSearch-Metadata-Hub allows you to search for metadata using multiple parameters. Follow the steps below to perform an advanced search:
+The Advanced Search feature of the MdH-OpenSearch allows you to search for metadata using multiple parameters. Follow the steps below to perform an advanced search:
 
 1. Click on the "Search" option in the navigation bar and select "Advanced Search".
 
@@ -54,12 +54,12 @@ The Advanced Search feature of the OpenSearch-Metadata-Hub allows you to search 
 
 The Advanced Search feature provides a powerful way to narrow down your search and find specific metadata based on multiple criteria.
 
-# Dashboards from OpenSearch Dashboard
+# Dashboards from OpenSearch-Dashboard
 
-The OpenSearch-Metadata-Hub imports your Dashboards from the OpenSearch Dashboard and can display them. Here's how to do it:
+The MdH-OpenSearch imports your Dashboards from the OpenSearch-Dashboard and can display them. Here's how to do it:
 
 1. Create a Dashboard in the OpenSearch Dashboard under the "Dashboard" tab. Make sure to click on the "Save" button and provide a name for the Dashboard. This step is essential for the Dashboard to be shown in the OpenSearch-Metadata-Hub.
 
 2. Upon refreshing the OpenSearch-Metadata-Hub site, you can see all current available Dashboards. By using the "Panel configuration", you can manage, which ones should be shown.
 
-By following these steps, you can seamlessly integrate Dashboards created in the OpenSearch Dashboard into the OpenSearch-Metadata-Hub and easily access and toggle their display within the hub's interface.
+By following these steps, you can seamlessly integrate Dashboards created in the OpenSearch Dashboard into the MdH-OpenSearch and easily access and toggle their display within the hub's interface.
