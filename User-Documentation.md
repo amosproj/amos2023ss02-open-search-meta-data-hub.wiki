@@ -54,14 +54,12 @@ The Advanced Search feature of the OpenSearch-Metadata-Hub allows you to search 
 
 The Advanced Search feature provides a powerful way to narrow down your search and find specific metadata based on multiple criteria.
 
-# Visualizations from OpenSearch Dashboard
+# Dashboards from OpenSearch Dashboard
 
-The OpenSearch-Metadata-Hub imports your Visualizations from the OpenSearch Dashboard and can display them. Here's how to do it:
+The OpenSearch-Metadata-Hub imports your Dashboards from the OpenSearch Dashboard and can display them. Here's how to do it:
 
-1. Create a Visualization in the OpenSearch Dashboard under the "Visualize" tab. Make sure to click on the "Save" button and provide a name for the Visualization. This step is essential for the Visualization to be shown in the OpenSearch-Metadata-Hub.
+1. Create a Dashboard in the OpenSearch Dashboard under the "Dashboard" tab. Make sure to click on the "Save" button and provide a name for the Dashboard. This step is essential for the Dashboard to be shown in the OpenSearch-Metadata-Hub.
 
-2. Upon refreshing the OpenSearch-Metadata-Hub site, you will find a table that contains the titles, types (e.g., Pie or Horizontal Bar), and the last update date of all the saved Visualizations from the OpenSearch Dashboard.
+2. Upon refreshing the OpenSearch-Metadata-Hub site, you can see all current available Dashboards. By using the "Panel configuration", you can manage, which ones should be shown.
 
-3. To toggle the display of a specific Visualization, simply click on its title in the table.
-
-By following these steps, you can seamlessly integrate Visualizations created in the OpenSearch Dashboard into the OpenSearch-Metadata-Hub and easily access and toggle their display within the hub's interface.
+By following these steps, you can seamlessly integrate Dashboards created in the OpenSearch Dashboard into the OpenSearch-Metadata-Hub and easily access and toggle their display within the hub's interface.
