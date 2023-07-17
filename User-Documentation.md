@@ -8,7 +8,7 @@ The navigation bar of the OpenSearch-Metadata-Hub website offers easy access to 
 
 - **Search**: Clicking on the "Search" option allows you to perform searches on metadata.
 
-    - **Simple Search**: The "Simple Search" option enables you to perform a full-text search on the metadata tag "FileName".
+    - **Simple Search**: The "Simple Search" option enables you to perform a full-text search on all text-based metadatatags.
 
     - **Advanced Search**: The "Advanced Search" option allows you to search for metadata using multiple parameters.
 
@@ -18,15 +18,15 @@ The navigation bar of the OpenSearch-Metadata-Hub website offers easy access to 
 
 # Simple Search
 
-The MdH-OpenSearch offers a full-text search functionality on the metadata tag "FileName". Using the search bar, you can find specific metadata based on your search criteria. Here's how to use the full-text search feature:
+The MdH-OpenSearch offers a full-text search functionality on all text fields. Using the search bar, you can find specific metadata based on your search criteria. Here's how to use the full-text search feature:
 
 1. Click on the "Search" option in the navigation bar and select "Simple Search".
 
-2. Enter the name or a part of the name of the requested file in the search bar.
+2. Enter a keyword or a part of a keyword of the requested file in the search bar.
 
 3. Click the "Search" button to initiate the search.
 
-4. The MdH-OpenSearch will perform a search across all file names and display the results that match your query. You can browse through the search results and click on specific items to view detailed information.
+4. The MdH-OpenSearch will perform a search across all text fields and display the results that match your query. You can browse through the search results and click on specific items to view detailed information.
 
 The full-text search feature allows you to quickly locate relevant metadata, making it easier to find the information you need.
 
