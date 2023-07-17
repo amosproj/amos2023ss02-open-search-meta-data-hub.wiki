@@ -68,6 +68,17 @@ For production workloads on Linux, it is important to configure the virtual memo
 
 6. Once the services are up and running, you can access the OpenSearch-Metadata-Hub website on your local machine at `http://localhost:8000`.
 
+# Import Pipeline Cronjob
+
+By default, a cronjob is set up to execute the import pipeline every night at 2 am. This cronjob ensures that data is regularly imported into the OpenSearch-Metadata-Hub. The logs of the cronjob are written to /var/log/cronjob_log. If you wish to change the time interval or customize the cronjob, follow these steps:
+
+1. Open the cronjob file under src/application/res/import-script/cronjob
+
+2. Modify the cron expression to set the desired time interval for executing the import pipeline.
+
+3. Save the file.
+
+
 # Stopping the Services
 
 To stop all services, follow these steps:

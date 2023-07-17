@@ -24,7 +24,7 @@ Next to the "OpenSearch Node" an additional dashboard as a administrative tool r
 The main application runs in a third Docker container called "Application". This container consists of two components. 
 
 #### Data-Import
-The "Data-Import" component functions as an import script to automatically import data from the MetaDataHub into the "OpenSearch Node". Via a Python SDK and a GraphQL query various data can be requested from the MetaDataHub and then be uploaded into the OpenSearch Node that runs in the other Docker container. This is done by using a Python library called "opensearch-py". 
+The "Data-Import" component functions as an import script to automatically import data from the MetaDataHub into the "OpenSearch Node" and keep this data up to date by employing a cronjob that runs regularly. Via a Python SDK and a GraphQL query various data can be requested from the MetaDataHub and then be uploaded into the OpenSearch Node that runs in the other Docker container. This is done by using a Python library called "opensearch-py". 
 
 Note, that you can easily create your own GraphQL-Queries, if needed. For this purpose, just have a look on `src/application/res/import-script/graphql_queries.py`.
 
