@@ -41,7 +41,7 @@ For production workloads on Linux, it is important to configure the virtual memo
 
 # Getting Started
 
-1. Start "Docker Desktop" on your machine.
+1. Start "Docker Desktop" on your machine. If you haven't installed it yet, just [install it](https://docs.docker.com/desktop/) before.
 
 2. Navigate to our repository and download the latest release of the OpenSearch-Metadata-Hub project: [link to the release](https://github.com/amosproj/amos2023ss02-open-search-meta-data-hub/releases)
 
