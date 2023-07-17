@@ -70,7 +70,7 @@ For production workloads on Linux, it is important to configure the virtual memo
 
 # Import Pipeline Cronjob
 
-By default, a cronjob is set up to execute the import pipeline every night at 2 am. This cronjob ensures that data is regularly imported into the OpenSearch-Metadata-Hub. If you wish to change the time interval or customize the cronjob, follow these steps:
+By default, a cronjob is set up to execute the import pipeline every night at 2 am. This cronjob ensures that data is regularly imported into the OpenSearch-Metadata-Hub. The logs of the cronjob are written to /var/log/cronjob_log. If you wish to change the time interval or customize the cronjob, follow these steps:
 
 1. Open the cronjob file under src/application/res/import-script/cronjob
 
