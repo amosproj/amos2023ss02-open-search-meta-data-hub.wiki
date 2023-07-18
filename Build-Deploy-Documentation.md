@@ -125,8 +125,21 @@ Here is a list with all configurable settings and their default settings. Note, 
 | `localhost` | Set this to `True` to test and debug the software locally. It is not recommended to use this mode in other purposes. | `False` | `True` |
 | `index_name` | The name of the OpenSearch-Node, where the imported data is stored. | `amoscore` | `amoscore` |
 | `search_size` | Specify, how much search results should be displayed. | `24` | `25` |
-| `limit` | Specify the maximum amount of imported data per period. | `False` | `100` |
+| `limit` | Specify the maximum amount of imported data per period. | unlimited (don't use this setting in the config file) | `100` |
 | `selected_tags` | Specify, which tags should be imported. Note, that this setting will only be applied, if `only_selected_tags` is set to `True`. | `FileName;FileSize;FileType;SourceFile` | `FileName;FileSize;FileType` |
 | `only_selected_tags` | See above. | `False` | `True` |
 | `only_new_data` | Only import data, which wasn't yet imported. | `True` | `False` |
-| `file_types` | Specify, which file types should be imported. For example, if you have an import limit of 100 and you just want to import `.xml`- and `.jpeg`-files, then the import pipeline will import 50 `.xml`- and 50 `.jpeg`-Files at maximum. | all file types, encoded as `""` | `XML;JPEG` |
+| `file_types` | Specify, which file types should be imported. For example, if you have an import limit of 100 and you just want to import `.xml`- and `.jpeg`-files, then the import pipeline will import 50 `.xml`- and 50 `.jpeg`-Files at maximum. | all file types, encoded as `` | `XML;JPEG` |
+
+Here is an example configuration file:
+````
+[General]
+localhost = False
+index_name = amoscore
+search_size = 24
+#limit = 100
+selected_tags = FileName;FileSize;FileType;SourceFile
+only_selected_tags = False
+only_new_data = True
+file_types =
+````
