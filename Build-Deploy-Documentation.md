@@ -129,4 +129,4 @@ Here is a list with all configurable settings and their default settings. Note, 
 | `selected_tags` | Specify, which tags should be imported. Note, that this setting will only be applied, if `only_selected_tags` is set to `True`. | `FileName;FileSize;FileType;SourceFile` | `FileName;FileSize;FileType` |
 | `only_selected_tags` | See above. | `False` | `True` |
 | `only_new_data` | Only import data, which wasn't yet imported. | `True` | `False` |
-| `file_types` | Specify, which file types should be imported. For example, if you have an import limit of 100 and you just want to import `.xml`- and `.jpeg`-files, then the import pipeline will import 50 `.xml`- and 50 `.jpeg`-Files at maximum. | all file types | `XML;JPEG` |
+| `file_types` | Specify, which file types should be imported. For example, if you have an import limit of 100 and you just want to import `.xml`- and `.jpeg`-files, then the import pipeline will import 50 `.xml`- and 50 `.jpeg`-Files at maximum. | all file types, encoded as `""` | `XML;JPEG` |
